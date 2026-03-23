@@ -25,7 +25,7 @@ class User(AbstractUser):
     
     sfasfsfasdfads
     date_joinedsadf
-    dsa
-    
+    dsadsfasdfasdfashfasdhfkhasdkfhgasdfjasdljfhaksd
+
 
 
